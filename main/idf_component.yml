@@ -1,0 +1,8 @@
+## IDF Component Manager Manifest File
+dependencies:
+  ## Required IDF version
+  idf:
+    version: '>=4.1.0'
+  waveshare/esp_lcd_jd9365_10_1: ^1.0.4
+  lvgl/lvgl: ^9.5.0
+  espressif/esp_lvgl_port: ^2.0.0

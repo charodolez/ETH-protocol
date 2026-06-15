@@ -1,0 +1,23 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "protocol/esp32_protocol.c"
+        "display/display.c"
+        "eth/ethernet.c"
+        "sdmmc/sdmmc.c"
+        "handlers/cmd.c"
+        "handlers/file_transfer/file_transfer.c"
+        "handlers/pn532/pn532.c"
+        "handlers/pn532/pn532_esp32.cpp"
+        "handlers/pn532/pn532_esp32_spi.cpp"
+        "handlers/pn532/nfc.c"
+    INCLUDE_DIRS
+        "."
+        "protocol"
+        "display"
+        "eth"
+        "sdmmc"
+        "handlers"
+        "handlers/file_transfer"
+        "handlers/pn532"
+)
